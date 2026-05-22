@@ -1,0 +1,145 @@
+.contactPage {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 32px;
+}
+
+.contactIntro {
+  display: grid;
+  gap: 16px;
+  text-align: center;
+}
+
+.overline {
+  color: #0f766e;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-size: 0.82rem;
+}
+
+.contactIntro h1 {
+  margin: 0;
+  color: #0f172a;
+  font-size: clamp(2.2rem, 3.5vw, 3.6rem);
+}
+
+.contactIntro p {
+  margin: 0 auto;
+  max-width: 720px;
+  color: #475569;
+  line-height: 1.85;
+  font-size: 1rem;
+}
+
+.contactGrid {
+  display: grid;
+  grid-template-columns: 1.14fr 0.86fr;
+  gap: 26px;
+}
+
+.infoPanel {
+  display: grid;
+  gap: 22px;
+}
+
+.card {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 28px;
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.08);
+}
+
+.card h2 {
+  margin: 0 0 16px;
+  color: #0f172a;
+}
+
+.card p {
+  margin: 0 0 10px;
+  color: #475569;
+  line-height: 1.75;
+  font-size: 1rem;
+}
+
+.contactForm {
+  display: grid;
+  gap: 20px;
+  padding: 30px;
+  border-radius: 28px;
+  background: #fff;
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.08);
+}
+
+.formHeader {
+  display: grid;
+  gap: 10px;
+}
+
+.formLabel {
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: #0f766e;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.contactForm h2 {
+  margin: 0;
+  color: #0f172a;
+  font-size: 2rem;
+}
+
+.formField {
+  display: grid;
+  gap: 8px;
+  color: #334155;
+  font-size: 0.95rem;
+}
+
+.formField input,
+.formField textarea {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 18px;
+  padding: 14px 16px;
+  font-size: 0.98rem;
+  color: #0f172a;
+  background: #f8fafc;
+  outline: none;
+}
+
+.formField input:focus,
+.formField textarea:focus {
+  border-color: #0f766e;
+  box-shadow: 0 0 0 4px rgba(15, 118, 110, 0.08);
+}
+
+.submitButton {
+  padding: 16px 22px;
+  border-radius: 18px;
+  border: none;
+  background: #0f766e;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.submitButton:hover {
+  background: #0f9c89;
+}
+
+@media (max-width: 900px) {
+  .contactGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .contactPage {
+    padding: 32px 20px;
+  }
+}
